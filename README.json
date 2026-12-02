@@ -19,7 +19,7 @@
             "open_issues": 353,
             "owner": "knockout",
             "repo": "knockout",
-            "stars": 10568,
+            "stars": 10570,
             "topics": [
               "data-binding",
               "javascript",
@@ -177,7 +177,7 @@
             "open_issues": 22,
             "owner": "AndreyAkinshin",
             "repo": "knockout-mvc",
-            "stars": 201,
+            "stars": 200,
             "topics": []
           },
           "first_seen": "2026-08-29T01:05:15.298Z"
@@ -732,7 +732,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:49:58.253Z",
+    "last_updated": "2026-12-02T14:32:38.883Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome plugins for Knockout",
